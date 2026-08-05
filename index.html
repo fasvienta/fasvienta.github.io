@@ -1,164 +1,256 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferry | Infrastructure Engineering</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        brand: {
-                            dark: '#050B14',
-                            primary: '#0ea5e9',
-                            accent: '#38bdf8',
-                            glass: 'rgba(15, 23, 42, 0.4)'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferry — Storage Infrastructure</title>
+  <meta name="description" content="Ferry — Storage Infrastructure Administrator. Distributed object storage, high-availability clustering, and critical incident response." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body class="bg-brand-dark text-slate-200 antialiased overflow-x-hidden">
+<body>
+  <div class="grid-overlay" aria-hidden="true"></div>
 
-    <canvas id="webgl-canvas" class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-auto"></canvas>
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">FERRY</span>
+        <span class="brand__role">/ storage-infra</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#log">Change log</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__status" title="Availability">
+        <span class="dot dot--live" aria-hidden="true"></span>
+        <span class="nav__status-text">Open to work</span>
+      </div>
+    </div>
+  </header>
 
-    <header class="fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-2xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400">
-                Ferry<span class="text-white">.</span>
-            </div>
-            <nav class="hidden md:flex gap-8 font-mono text-sm">
-                <a href="#about" class="hover:text-brand-accent transition-colors">01. About</a>
-                <a href="#expertise" class="hover:text-brand-accent transition-colors">02. Expertise</a>
-                <a href="#operations" class="hover:text-brand-accent transition-colors">03. Operations</a>
-                <a href="#contact" class="hover:text-brand-accent transition-colors">04. Contact</a>
-            </nav>
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__grid">
+        <div class="hero__lede">
+          <p class="eyebrow reveal">Storage Infrastructure Administrator</p>
+          <h1 class="hero__title reveal" data-delay="1">
+            I keep petabytes<br />online, intact,<br />and <span class="accent">answerable.</span>
+          </h1>
+          <p class="hero__sub reveal" data-delay="2">
+            I design and operate distributed object-storage clusters — the
+            high-availability kind that mission-critical systems lean on. Namespace
+            architecture, load-balanced data paths, replication integrity, and the
+            steady hand when a datacenter goes sideways at 3&nbsp;a.m.
+          </p>
+          <div class="hero__actions reveal" data-delay="3">
+            <a href="#log" class="btn btn--primary">Read the change log</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
         </div>
-    </header>
 
-    <main class="max-w-7xl mx-auto px-6 relative">
-        
-        <section id="about" class="min-h-screen flex flex-col justify-center pt-20 gs-reveal">
-            <p class="font-mono text-brand-accent mb-4">Hi, my name is</p>
-            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 tracking-tight">Ferry.</h1>
-            <h2 class="text-4xl md:text-6xl font-bold text-slate-400 mb-8 tracking-tight">I architect resilient infrastructure.</h2>
-            <p class="text-lg text-slate-400 max-w-2xl leading-relaxed mb-10">
-                I am a Storage Infrastructure Administrator specializing in enterprise-grade object storage, high-availability architecture, and critical incident response. I build and manage distributed clusters that ensure data integrity and seamless operations for mission-critical IT environments.
+        <!-- SIGNATURE: cluster telemetry readout -->
+        <aside class="telemetry reveal" data-delay="2" aria-label="Illustrative cluster telemetry">
+          <div class="telemetry__bar">
+            <span class="telemetry__title">cluster://prod-eu</span>
+            <span class="telemetry__health"><span class="dot dot--live" aria-hidden="true"></span> HEALTHY</span>
+          </div>
+          <dl class="telemetry__stats">
+            <div class="stat">
+              <dt>Uptime (rolling 90d)</dt>
+              <dd><span data-count="99.98" data-decimals="2">0.00</span><span class="unit">%</span></dd>
+            </div>
+            <div class="stat">
+              <dt>Usable capacity</dt>
+              <dd><span data-count="4.2" data-decimals="1">0.0</span><span class="unit">PB</span></dd>
+            </div>
+            <div class="stat">
+              <dt>Replication factor</dt>
+              <dd>3<span class="unit">×</span> <span class="stat__note">geo</span></dd>
+            </div>
+            <div class="stat">
+              <dt>Objects under mgmt</dt>
+              <dd><span data-count="1.8" data-decimals="1">0.0</span><span class="unit">B</span></dd>
+            </div>
+          </dl>
+          <div class="telemetry__ticker">
+            <span class="telemetry__ticker-label">ingest</span>
+            <span class="telemetry__ticker-val" id="throughput">— GB/s</span>
+            <span class="telemetry__ticker-label">p99</span>
+            <span class="telemetry__ticker-val" id="latency">— ms</span>
+          </div>
+          <div class="telemetry__nodes" id="nodes" aria-hidden="true"></div>
+          <p class="telemetry__foot">Representative figures — not live production data.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section" id="capabilities">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Capabilities</h2>
+        <p class="section__note">What I own end to end.</p>
+      </div>
+
+      <div class="spec">
+        <article class="spec__row">
+          <div class="spec__key">
+            <h3>Object storage at scale</h3>
+            <span class="spec__tag">core</span>
+          </div>
+          <p class="spec__val">
+            Namespace and bucket architecture, HA clustering, and geo-replicated node
+            management for large data footprints. Comfortable with S3-compatible and
+            filesystem-enabled workloads on enterprise platforms such as Dell ECS.
+          </p>
+        </article>
+
+        <article class="spec__row">
+          <div class="spec__key">
+            <h3>Traffic &amp; data paths</h3>
+            <span class="spec__tag">networking</span>
+          </div>
+          <p class="spec__val">
+            L4/L7 load-balancer VIP design in front of storage endpoints — moving
+            heavy workflows off direct node addressing to balanced, redundant paths
+            for throughput and clean failover.
+          </p>
+        </article>
+
+        <article class="spec__row">
+          <div class="spec__key">
+            <h3>Resilience &amp; archival</h3>
+            <span class="spec__tag">data protection</span>
+          </div>
+          <p class="spec__val">
+            Enterprise backup integration, immutable / WORM archival migration, and the
+            performance tuning that keeps long-retention workloads from strangling live
+            I/O.
+          </p>
+        </article>
+
+        <article class="spec__row">
+          <div class="spec__key">
+            <h3>Incident command</h3>
+            <span class="spec__tag">operations</span>
+          </div>
+          <p class="spec__val">
+            Runbook-driven response under pressure: graceful cluster shutdown,
+            integrity verification, and the after-action reporting that stops the same
+            fire twice.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHANGE LOG / OPERATIONS -->
+    <section class="section" id="log">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Change log</h2>
+        <p class="section__note">Selected operations, most recent first.</p>
+      </div>
+
+      <ol class="log">
+        <li class="log__entry" data-status="active">
+          <div class="log__meta">
+            <time datetime="2026-Q2">2026 · Q2</time>
+            <span class="chip chip--active">Ongoing</span>
+          </div>
+          <div class="log__body">
+            <h3>Multi-site maintenance &amp; audit program</h3>
+            <p>
+              Running preventative and corrective maintenance cycles across multi-site
+              enterprise storage clusters, with executive-facing uptime reporting.
+              Turned ad-hoc firefighting into a scheduled, auditable cadence.
             </p>
-            <div>
-                <a href="#operations" class="inline-block border border-brand-accent text-brand-accent px-8 py-4 rounded font-mono text-sm hover:bg-brand-accent/10 transition-colors duration-300">
-                    Explore My Operations
-                </a>
-            </div>
-        </section>
+          </div>
+        </li>
 
-        <section id="expertise" class="py-32 gs-reveal">
-            <div class="flex items-center gap-4 mb-12">
-                <h2 class="text-3xl font-bold text-white"><span class="font-mono text-brand-accent text-xl mr-2">02.</span> Core Expertise</h2>
-                <div class="h-[1px] bg-slate-700 flex-grow max-w-xs"></div>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
-                    <div class="text-brand-accent mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Object Storage</h3>
-                    <p class="text-slate-400 text-sm">Namespace configuration, high-availability clustering, and geo-replicated node management for massive data footprints.</p>
-                </div>
-
-                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
-                    <div class="text-brand-accent mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Traffic Distribution</h3>
-                    <p class="text-slate-400 text-sm">Layer 4/7 Load Balancer VIP configuration to optimize throughput, redundancy, and secure client connectivity.</p>
-                </div>
-
-                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
-                    <div class="text-brand-accent mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Data Resilience</h3>
-                    <p class="text-slate-400 text-sm">Enterprise backup integration, immutable archival workload migration, and critical performance tuning.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="operations" class="py-32 gs-reveal">
-            <div class="flex items-center gap-4 mb-16">
-                <h2 class="text-3xl font-bold text-white"><span class="font-mono text-brand-accent text-xl mr-2">03.</span> Key Operations</h2>
-                <div class="h-[1px] bg-slate-700 flex-grow max-w-xs"></div>
-            </div>
-
-            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-700 before:to-transparent">
-                
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-brand-accent bg-brand-dark text-brand-accent shadow-[0_0_10px_rgba(56,189,248,0.5)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
-                        <div class="w-2 h-2 bg-brand-accent rounded-full"></div>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-xl">
-                        <span class="font-mono text-brand-accent text-sm mb-2 block">Q2 2026</span>
-                        <h3 class="text-xl font-bold text-white mb-2">Storage Maintenance & Auditing</h3>
-                        <p class="text-slate-400 text-sm">Directed comprehensive preventative and corrective maintenance cycles for major, multi-site enterprise storage clusters. Compiled detailed executive reports to ensure uninterrupted uptime.</p>
-                    </div>
-                </div>
-
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-brand-dark text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors duration-300 group-hover:border-brand-accent group-hover:text-brand-accent">
-                        <div class="w-2 h-2 bg-current rounded-full"></div>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-xl">
-                        <span class="font-mono text-brand-accent text-sm mb-2 block">Q2 2026</span>
-                        <h3 class="text-xl font-bold text-white mb-2">Archival Workload Optimization</h3>
-                        <p class="text-slate-400 text-sm">Re-architected the network path for heavy archival backup workflows. Migrated traffic from direct storage endpoints to load-balanced VIPs, drastically increasing throughput.</p>
-                    </div>
-                </div>
-
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-brand-dark text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors duration-300 group-hover:border-brand-accent group-hover:text-brand-accent">
-                        <div class="w-2 h-2 bg-current rounded-full"></div>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-xl">
-                        <span class="font-mono text-brand-accent text-sm mb-2 block">Q1 2026</span>
-                        <h3 class="text-xl font-bold text-white mb-2">Thermal Emergency Response</h3>
-                        <p class="text-slate-400 text-sm">Managed a severe datacenter thermal emergency by orchestrating the rapid, graceful shutdown of distributed object storage nodes, ensuring 100% data integrity.</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section id="contact" class="py-32 mb-20 text-center max-w-2xl mx-auto gs-reveal">
-            <h2 class="text-3xl font-bold text-white mb-4"><span class="font-mono text-brand-accent text-xl mr-2">04.</span> What's Next?</h2>
-            <h3 class="text-5xl font-extrabold text-white mb-6">Get In Touch</h3>
-            <p class="text-slate-400 mb-10">
-                I'm currently open for professional networking and technical discussions regarding enterprise storage architecture, datacenter operations, and infrastructure engineering.
+        <li class="log__entry" data-status="ok">
+          <div class="log__meta">
+            <time datetime="2026-Q2">2026 · Q2</time>
+            <span class="chip chip--ok">Optimized</span>
+          </div>
+          <div class="log__body">
+            <h3>Archival workload re-route</h3>
+            <p>
+              Re-architected the network path for heavy archival backup flows —
+              migrating from direct storage endpoints to load-balanced VIPs. Result:
+              markedly higher sustained throughput and a redundant path that survives a
+              node dropping.
             </p>
-            <a href="mailto:ferryhr24@gmail.com" class="inline-block border border-brand-accent text-brand-accent px-8 py-4 rounded font-mono text-sm hover:bg-brand-accent/10 transition-colors duration-300">
-                Say Hello
-            </a>
-        </section>
+          </div>
+        </li>
 
-        <footer class="text-center py-6 font-mono text-sm text-slate-500 border-t border-slate-800">
-            <p>Designed & Built by Ferry &copy; 2026</p>
-        </footer>
+        <li class="log__entry" data-status="incident">
+          <div class="log__meta">
+            <time datetime="2026-Q1">2026 · Q1</time>
+            <span class="chip chip--incident">Resolved · P1</span>
+          </div>
+          <div class="log__body">
+            <h3>Datacenter thermal emergency</h3>
+            <p>
+              Cooling failure threatened a live object-storage tier. Orchestrated a
+              rapid, ordered shutdown of distributed nodes ahead of thermal limits —
+              zero data loss, verified integrity on bring-up. The kind of hour that
+              doesn't show up on a dashboard but decides whether the data survives.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-    </main>
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title">Stack</h2>
+        <p class="section__note">Tools I reach for.</p>
+      </div>
+      <ul class="tags" aria-label="Technologies">
+        <li>Dell ECS</li>
+        <li>S3-compatible object storage</li>
+        <li>NFS / filesystem buckets</li>
+        <li>L4/L7 load balancing</li>
+        <li>VIP &amp; failover</li>
+        <li>Geo-replication</li>
+        <li>Immutable / WORM archival</li>
+        <li>Enterprise backup</li>
+        <li>Linux</li>
+        <li>Runbooks &amp; incident response</li>
+        <li>Capacity planning</li>
+        <li>Performance tuning</li>
+      </ul>
+    </section>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="contact">
+        <span class="section__index">04</span>
+        <h2 class="contact__title">Let's talk infrastructure.</h2>
+        <p class="contact__sub">
+          Open to conversations about enterprise storage architecture, datacenter
+          operations, and keeping critical systems boringly reliable.
+        </p>
+        <a href="mailto:your.email@example.com" class="btn btn--primary btn--lg">Say hello</a>
+        <p class="contact__alt">or find the details you need and reach out however suits.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Ferry — Storage Infrastructure</span>
+    <span class="footer__meta">Built &amp; maintained by Ferry · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
