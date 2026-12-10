@@ -8,9 +8,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <meta name="theme-color" content="#10131b" />
+  <link rel="canonical" href="https://fasvienta.my.id/" />
+  <script>try{const t=localStorage.getItem('fasvienta-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch{}</script>
+  <style>
+
+/* Fasvienta / Field Notes — shared palette, portfolio-specific layout. */
+:root{color-scheme:dark;--bg:#10131b;--surface:#171d29;--surface2:#20283a;--ink:#e8edf8;--muted:#aab6cd;--line:#343e51;--accent:#aab4ff;--accent-bg:#242b4e;--shadow:0 24px 64px #0003;--ok:#80d9ae;--warn:#f5c07b;--max:1140px;--mono:"IBM Plex Mono",ui-monospace,monospace;--sans:"IBM Plex Sans",system-ui,sans-serif;--display:"Space Grotesk",system-ui,sans-serif}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){color-scheme:light;--bg:#f8f9fc;--surface:#fff;--surface2:#edf0f8;--ink:#1e2537;--muted:#525f75;--line:#cdd3e0;--accent:#414db5;--accent-bg:#e7eaff;--shadow:0 24px 64px #25325513;--ok:#18764a;--warn:#92500c}}
+:root[data-theme=light]{color-scheme:light;--bg:#f8f9fc;--surface:#fff;--surface2:#edf0f8;--ink:#1e2537;--muted:#525f75;--line:#cdd3e0;--accent:#414db5;--accent-bg:#e7eaff;--shadow:0 24px 64px #25325513;--ok:#18764a;--warn:#92500c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);min-width:0}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}button{font:inherit;cursor:pointer}h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{font-family:var(--display);line-height:1.18}main,.nav__inner,.footer{width:min(var(--max),calc(100% - 64px));margin-inline:auto}.grid-overlay{position:fixed;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(90deg,transparent 0 63px,var(--line) 63px 64px),repeating-linear-gradient(0deg,transparent 0 63px,var(--line) 63px 64px);opacity:.09;mask-image:linear-gradient(#000,transparent 68%)}body{isolation:isolate}.skip{position:absolute;left:16px;top:-100px;padding:10px;background:var(--surface);z-index:10}.skip:focus{top:10px}.nav{border-bottom:1px solid var(--line);background:var(--bg)}.nav__inner{min-height:80px;display:flex;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:9px;white-space:nowrap}.brand__mark{display:grid;place-items:center;width:36px;height:36px;background:var(--accent-bg);border:1px solid var(--line);border-radius:8px;color:var(--accent)}.brand__mark:before{content:"F/";font:700 16px var(--mono)}.brand__name{font:700 16px var(--display);letter-spacing:.04em}.brand__role{font:11px var(--mono);color:var(--muted)}.nav__links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:13px;color:var(--muted)}.nav__links a{white-space:nowrap}.nav__status{display:flex;align-items:center;gap:7px;white-space:nowrap;font:11px var(--mono);color:var(--ok)}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none}.dot--live{box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 12%,transparent)}.theme{width:36px;height:36px;display:grid;place-items:center;flex:none;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink)}.theme:hover{background:var(--surface)}.theme svg{width:18px;height:18px}.hero{padding:76px 0 68px}.hero__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}.eyebrow,.section__index,.section__note,.journal__category,.journal__kicker{font:600 11px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase}.eyebrow,.accent,.section__index{color:var(--accent)}.hero__title{font-size:clamp(42px,5.6vw,76px);letter-spacing:-.065em;line-height:1.02;margin:18px 0 23px}.hero__sub{color:var(--muted);max-width:62ch;font-size:17px}.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:10px 15px;border-radius:7px;font-weight:600;font-size:14px;line-height:1.3;border:1px solid var(--line)}.btn--primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.btn--primary:hover{color:var(--bg);filter:brightness(.94)}.btn--ghost:hover{background:var(--surface)}.btn--lg{padding:13px 24px}.hero__blog{font-size:13px;color:var(--accent);padding:10px 0}.telemetry{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);font-family:var(--mono)}.telemetry__bar{display:flex;align-items:center;justify-content:space-between;padding:17px 20px;border-bottom:1px solid var(--line);font-size:11px;gap:8px}.telemetry__title{color:var(--muted)}.telemetry__health{color:var(--ok);font-size:10px;display:flex;align-items:center;gap:7px}.telemetry__stats{display:grid;grid-template-columns:1fr 1fr}.stat{min-width:0;padding:23px 20px;border-bottom:1px solid var(--line)}.stat:nth-child(odd){border-right:1px solid var(--line)}.stat dt{font-size:10px;color:var(--muted);margin-bottom:10px}.stat dd{font-size:clamp(22px,3vw,34px);font-weight:500;letter-spacing:-.05em;line-height:1.2;white-space:nowrap}.unit,.stat__note{font-size:12px;color:var(--accent);margin-left:4px;letter-spacing:0}.stat__note{color:var(--muted);font-size:10px}.telemetry__ticker{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:15px 20px;font-size:11px}.telemetry__ticker-label{color:var(--muted)}.telemetry__ticker-val{color:var(--accent)}.telemetry__nodes{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;padding:0 20px 10px}.telemetry__nodes span{height:11px;border-radius:3px;background:var(--accent-bg);border:1px solid var(--line)}.telemetry__nodes span:nth-child(3n),.telemetry__nodes span:nth-child(7n){background:var(--accent);opacity:.65}.telemetry__foot{padding:4px 20px 18px;color:var(--muted);font-size:10px}.section{padding:29px 0 60px;border-top:1px solid var(--line)}.section__head{display:flex;align-items:baseline;gap:14px;margin-bottom:25px}.section__title{font-size:32px;letter-spacing:-.04em}.section__note{margin-left:auto;color:var(--muted);text-align:right;font-weight:400;letter-spacing:.03em;text-transform:none}.spec__row{display:grid;grid-template-columns:minmax(200px,.8fr) 1.2fr;gap:34px;border-bottom:1px solid var(--line);padding:20px 0}.spec__row:first-child{padding-top:0}.spec__key h3,.log__body h3{font-size:20px;letter-spacing:-.025em;margin:0 0 8px}.spec__tag,.chip{display:inline-block;font:500 10px/1.4 var(--mono);color:var(--accent);background:var(--accent-bg);border-radius:4px;padding:5px 8px}.spec__val,.log__body p{color:var(--muted);font-size:15px}.log{list-style:none;padding:0;margin:0}.log__entry{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:23px 0;border-bottom:1px solid var(--line)}.log__entry:first-child{padding-top:0}.log__meta{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.log__meta time{font:12px var(--mono);color:var(--muted)}.chip--ok{color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--surface))}.chip--incident{color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,var(--surface))}.tags,.journal__topics{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}.tags li,.journal__topics li{border:1px solid var(--line);border-radius:6px;padding:8px 11px;background:var(--surface);color:var(--muted);font:12px var(--mono)}.journal{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;align-items:stretch}.journal__intro,.journal__article{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}.journal__intro{padding:32px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.journal__brand{display:flex;align-items:center;gap:11px;margin-bottom:25px;font-family:var(--display);line-height:1.2}.journal__brand strong{font-size:15px;letter-spacing:.04em}.journal__brand small{display:block;font:10px var(--mono);color:var(--muted);margin-top:4px;letter-spacing:.1em}.journal__mark{display:grid;place-items:center;width:39px;height:39px;border-radius:8px;background:var(--accent-bg);border:1px solid var(--line);color:var(--accent);font:700 17px var(--mono)}.journal__intro h3{font-size:clamp(29px,3.5vw,40px);letter-spacing:-.045em;margin-bottom:12px}.journal__intro p,.journal__copy p:not(.journal__category){color:var(--muted);font-size:15px}.journal__topics{margin:22px 0 25px;gap:6px}.journal__topics li{font-size:10px;padding:6px 8px;background:var(--bg)}.journal__domain{font:11px var(--mono);color:var(--muted);margin-top:12px;overflow-wrap:anywhere}.journal__visual{padding:24px 28px;background:linear-gradient(120deg,#343c8a50,transparent 75%),repeating-linear-gradient(90deg,transparent 0 31px,#aab4ff0c 31px 32px),repeating-linear-gradient(0deg,transparent 0 31px,#aab4ff0c 31px 32px),#151a2b;color:#e8edf8;border-bottom:1px solid var(--line)}.journal__kicker{display:block;color:#b6c1ff;margin-bottom:10px;font-size:10px}.journal__chat{border:1px solid #47506b;border-radius:10px;background:#202638;overflow:hidden;max-width:370px;margin:auto;font:12px/1.4 var(--sans)}.journal__chathead{display:flex;align-items:center;gap:10px;border-bottom:1px solid #47506b;padding:9px 12px;font-weight:600}.journal__chathead small{display:block;font-size:10px;font-weight:400;color:#aab6cd}.journal__avatar{display:grid;place-items:center;border-radius:50%;background:#5865f2;width:26px;height:26px}.journal__messages{display:flex;flex-direction:column;gap:7px;padding:12px}.journal__messages span{background:#303950;border-radius:7px 7px 7px 2px;padding:7px 10px;max-width:92%;align-self:flex-start}.journal__messages span:nth-child(2){align-self:flex-end;background:#424d94;border-radius:7px 7px 2px 7px}.journal__illustrative{display:block;color:#b5bed3;font-size:10px;margin-top:9px;text-align:center}.journal__copy{padding:25px 28px 27px}.journal__category{color:var(--accent);font-size:10px}.journal__copy h3{font-size:26px;letter-spacing:-.035em;margin:10px 0}.journal__meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px;margin-top:14px}.journal__read{display:inline-flex;gap:10px;margin-top:15px;color:var(--accent);font-size:14px;font-weight:600}.journal__read:hover{text-decoration:underline}.section--contact{padding-bottom:45px}.contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:40px}.contact__title{font-size:clamp(32px,4vw,48px);letter-spacing:-.05em;margin:10px 0}.contact__sub{color:var(--muted);max-width:65ch;margin:0 0 22px}.contact__alt{color:var(--muted);font-size:12px;margin-top:14px}.footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 30px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.footer a{color:var(--accent)}
+@media(max-width:1020px){.nav__inner{flex-wrap:wrap;gap:12px;padding:12px 0}.nav__links{order:3;width:100%;margin-left:0;gap:22px;flex-wrap:wrap}.theme{margin-left:auto}.hero__grid{gap:32px}.hero__title{font-size:clamp(42px,6vw,62px)}.hero__actions{gap:9px}.brand__role{display:none}}
+@media(max-width:760px){main,.nav__inner,.footer{width:calc(100% - 40px)}.hero{padding:48px 0}.hero__grid,.journal{grid-template-columns:1fr;gap:24px}.hero__title{font-size:clamp(42px,8.4vw,64px)}.telemetry__stats .stat dd{font-size:30px}.section{padding:24px 0 42px}.section__head{flex-wrap:wrap;gap:8px 12px;margin-bottom:22px}.section__note{width:100%;margin-left:0;text-align:left}.section__title{font-size:28px}.spec__row,.log__entry{grid-template-columns:1fr;gap:10px;padding:18px 0}.log__meta{flex-direction:row;align-items:center;flex-wrap:wrap}.journal__intro,.contact{padding:25px}.journal__visual,.journal__copy{padding:22px}.nav__links{gap:10px 17px}.nav__status{font-size:10px}.footer{align-items:flex-start;flex-direction:column}}
+@media(max-width:360px){main,.nav__inner,.footer{width:calc(100% - 28px)}.hero__title{font-size:38px}.nav__inner{gap:8px}.nav__links{font-size:12px;gap:10px}.stat{padding:18px 12px}.telemetry__bar{padding:12px}.telemetry__ticker{padding:12px}.journal__intro,.journal__copy,.journal__visual{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  </style>
 </head>
 <body>
+  <a class="skip" href="#top">Skip to content</a>
   <div class="grid-overlay" aria-hidden="true"></div>
 
   <header class="nav" id="nav">
@@ -24,8 +40,10 @@
         <a href="#capabilities">Capabilities</a>
         <a href="#log">Change log</a>
         <a href="#stack">Stack</a>
+        <a href="#blog">Field notes</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="theme" id="theme" type="button" aria-label="Switch color theme" title="Switch color theme">◐</button>
       <div class="nav__status" title="Availability">
         <span class="dot dot--live" aria-hidden="true"></span>
         <span class="nav__status-text">Open to work</span>
@@ -52,6 +70,7 @@
           <div class="hero__actions reveal" data-delay="3">
             <a href="#log" class="btn btn--primary">Read the change log</a>
             <a href="#contact" class="btn btn--ghost">Get in touch</a>
+            <a href="#blog" class="hero__blog">Read field notes <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
@@ -64,11 +83,11 @@
           <dl class="telemetry__stats">
             <div class="stat">
               <dt>Uptime (rolling 90d)</dt>
-              <dd><span data-count="99.98" data-decimals="2">0.00</span><span class="unit">%</span></dd>
+              <dd><span data-count="99.98" data-decimals="2">99.98</span><span class="unit">%</span></dd>
             </div>
             <div class="stat">
               <dt>Usable capacity</dt>
-              <dd><span data-count="4.2" data-decimals="1">0.0</span><span class="unit">PB</span></dd>
+              <dd><span data-count="4.2" data-decimals="1">4.2</span><span class="unit">PB</span></dd>
             </div>
             <div class="stat">
               <dt>Replication factor</dt>
@@ -76,7 +95,7 @@
             </div>
             <div class="stat">
               <dt>Objects under mgmt</dt>
-              <dd><span data-count="1.8" data-decimals="1">0.0</span><span class="unit">B</span></dd>
+              <dd><span data-count="1.8" data-decimals="1">1.8</span><span class="unit">B</span></dd>
             </div>
           </dl>
           <div class="telemetry__ticker">
@@ -85,8 +104,8 @@
             <span class="telemetry__ticker-label">p99</span>
             <span class="telemetry__ticker-val" id="latency">— ms</span>
           </div>
-          <div class="telemetry__nodes" id="nodes" aria-hidden="true"></div>
-          <p class="telemetry__foot">Representative figures — not live production data.</p>
+          <div class="telemetry__nodes" id="nodes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <p class="telemetry__foot">Representative figures — not live production data. Ingest and p99 not sampled.</p>
         </aside>
       </div>
     </section>
@@ -231,10 +250,43 @@
       </ul>
     </section>
 
+    <!-- FIELD NOTES / BLOG -->
+    <section class="section" id="blog" aria-labelledby="blog-heading">
+      <div class="section__head">
+        <span class="section__index">04</span>
+        <h2 class="section__title" id="blog-heading">Field notes</h2>
+        <p class="section__note">Beyond the console.</p>
+      </div>
+      <div class="journal">
+        <div class="journal__intro">
+          <div class="journal__brand"><span class="journal__mark" aria-hidden="true">F/</span><div><strong>FASVIENTA</strong><small>FIELD NOTES</small></div></div>
+          <h3>Curiosity, documented.</h3>
+          <p>Personal observations and practical technical notes on technology, systems, and life on the internet. A place to document what I learn, investigate what goes wrong, and share what might help someone else.</p>
+          <ul class="journal__topics" aria-label="Editorial topics"><li>Infrastructure</li><li>Networking</li><li>Cybersecurity</li><li>Digital life</li></ul>
+          <a class="btn btn--primary" href="https://blog.fasvienta.my.id/">Explore the blog <span aria-hidden="true">↗</span></a>
+          <span class="journal__domain">blog.fasvienta.my.id</span>
+        </div>
+        <article class="journal__article">
+          <div class="journal__visual" aria-hidden="true">
+            <span class="journal__kicker">01 / THE UNEXPECTED REQUEST</span>
+            <div class="journal__chat"><div class="journal__chathead"><span class="journal__avatar">?</span><div>Unknown contact<small>New friend request</small></div></div><div class="journal__messages"><span>Hey! Aren't you my friend from IK?</span><span>Sorry, I don't play that game.</span><span>Oh, my mistake! Can we still be friends?</span></div></div>
+            <span class="journal__illustrative">Illustrative conversation · Not an actual transcript</span>
+          </div>
+          <div class="journal__copy">
+            <p class="journal__category">FEATURED ARTICLE / CYBERSECURITY</p>
+            <h3><a href="https://blog.fasvienta.my.id/articles/discord-wrong-person-scam/">The Rom-Com That Never Was</a></h3>
+            <p>Anatomy of Discord’s “Wrong Person” Scam — when a possible new friendship turns into a lesson in social engineering.</p>
+            <div class="journal__meta"><time datetime="2026-12-08">Dec 8, 2026</time><span>·</span><span>7 min read</span></div>
+            <a class="journal__read" href="https://blog.fasvienta.my.id/articles/discord-wrong-person-scam/">Read article <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section class="section section--contact" id="contact">
       <div class="contact">
-        <span class="section__index">04</span>
+        <span class="section__index">05</span>
         <h2 class="contact__title">Let's talk infrastructure.</h2>
         <p class="contact__sub">
           Open to conversations about enterprise storage architecture, datacenter
@@ -248,9 +300,13 @@
 
   <footer class="footer">
     <span>Ferry — Storage Infrastructure</span>
+    <a href="https://blog.fasvienta.my.id/">Fasvienta / Field Notes ↗</a>
     <span class="footer__meta">Built &amp; maintained by Ferry · 2026</span>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script>
+  // Local theme preference; subdomains have separate browser storage.
+  (()=>{const root=document.documentElement,button=document.getElementById('theme'),media=matchMedia('(prefers-color-scheme: dark)');const current=()=>root.dataset.theme||(media.matches?'dark':'light');function update(){const dark=current()==='dark';button.setAttribute('aria-label',`Switch to ${dark?'light':'dark'} theme`);button.title=button.getAttribute('aria-label');button.innerHTML=dark?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>';document.querySelector('meta[name="theme-color"]').content=dark?'#10131b':'#f8f9fc';}button.addEventListener('click',()=>{root.dataset.theme=current()==='dark'?'light':'dark';try{localStorage.setItem('fasvienta-theme',root.dataset.theme)}catch{}update();});media.addEventListener?.('change',update);update();})();
+  </script>
 </body>
 </html>
